@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Secrets & credentials (VERY IMPORTANT)
+config/my_secrets.py
+my_secrets.py
+
+# Personal / runtime data
+data/password.txt
+data/data.txt
+
+# Logs
+*.log
+
+# Screenshots / generated files
+screenshots/
